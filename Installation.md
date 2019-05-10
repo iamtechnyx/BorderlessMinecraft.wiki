@@ -1,0 +1,1 @@
+No installation is required, but I would recommend saving the .exe in a folder other than downloads and pinning it your your task manager or start menu.
